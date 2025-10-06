@@ -13,6 +13,7 @@ body{
     background-image: url("./assets/download\ \(6\).jpeg");
     background-size: cover;
    background-repeat: no-repeat;
+   perspective: 500px;
 }
  img{
      max-height: 381px;
@@ -77,4 +78,17 @@ button:hover{
     background-color: rgb(114, 32, 190);
     transition: 1s;
 }
-
+.resposta{
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top:14rem;
+    color: #ca2222;
+    font-weight: 800;
+    height: 70px;
+    width: 150px;
+    border-radius: 50%;
+    transition: transform 3s, background 2s ease;
+    transform-style: preserve-3d;
+}

@@ -10,10 +10,18 @@ function sorteando() {
     }
 
     else{
+      const resposta=document.querySelector('.resposta');
       const result=Math.floor(Math.random() * (maior- menor + 1) + menor);
-    alert( result)
-
-       
+      resposta.innerHTML=result;
+      resposta.style.background="#dadadaff";
+      resposta.style.transform="rotateY(360deg) translateY(-150px)";
+      
+      setTimeout(() => {
+        resposta.innerHTML='';
+          resposta.style.background="";
+           resposta.style.transition="2";
+           resposta.style.transform=""
+      },4000); 
 
     
 }
